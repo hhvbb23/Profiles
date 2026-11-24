@@ -2,11 +2,15 @@
 # Maintained in hhvbb23/Profiles (branch: gemini-rules)
 # Format: Quantumult X filter .list. Select a single reliable proxy using force-policy.
 # Purpose: Gemini iOS app, login, region/streaming connectivity.
-# Last updated: 2026-11-10
+# Last updated: 2026-11-24
 # Important: region/account eligibility errors may remain even when all traffic is proxied.
 #
 # Core Gemini app and web frontend
 host, gemini.google.com, proxy
+host, geminiweb-pa.clients.google.com, proxy
+host, geminiweb-pa.clients6.google.com, proxy
+host, gemini.gstatic.com, proxy
+host, gemini.google, proxy
 host, bard.google.com, proxy
 host, robinfrontend-pa.googleapis.com, proxy
 host, webchannel-robinfrontend-pa.googleapis.com, proxy
